@@ -1,0 +1,1 @@
+Created a simple web application, dockerized the code and ran it on Elastic Kubernetes Service on AWS

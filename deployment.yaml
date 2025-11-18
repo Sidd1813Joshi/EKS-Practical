@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: flask-eks-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: flask-eks
+  template:
+    metadata:
+      labels:
+        app: flask-eks
+    spec:
+      containers:
+        - name: flask-container
+          image: siddhantj31/flask-eks-demo:v1
+          ports:
+            - containerPort: 5000
